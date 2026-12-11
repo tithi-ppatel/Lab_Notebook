@@ -1,16 +1,25 @@
-# [Date]
-- at the start of every work day, write down THREE things you want to accomplish
-	- these should be small, achievable goals
-- these tasks should be pulled from [[Priorities]]
+# 11/12/2026
+- do a gel
+- lab safety tour
+- fill out forms and upload certificates
 
 ## Daily To Do List
-- [ ] [enter task item here] (we suggest 3 per day)
-	- can add notes as you do tasks. but most detail should be in project specific notes
-- [ ] [task2]
-- [ ] [task3]
+- [ ] label gel and figure out how to upload
+- [x] run gel
+- [x] forms filled out
+- [x] upload certificates
 
-*Example:*
-- [ ] *Weigh 10 oyster shells*
-- [ ] *Autoclave glassware*
-- [ ] *Score 3 coralnet photos*
+
+
+
+
+# 09/12/2026
+
+- made RNA Later tubes
+## Daily To Do List
+- [x] set up github and lab notebook
+- [x] zotero set up and get added to group
+- [x] RNA Later tubes
+
+
 
